@@ -1,0 +1,15 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+jupyter
+flask
+gunicorn
+pytest
+joblib
+prophet
+prometheus_client
+
+prophet
+matplotlib
+scikit-learn
